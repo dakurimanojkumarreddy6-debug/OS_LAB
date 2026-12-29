@@ -1,0 +1,305 @@
+    1  pwd
+    2  mkdir
+    3  mkdir new_directory
+    4  pwd
+    5  mkdir new_directory
+    6  mkdir<manoj>
+    7  mkdir <new directory>
+    8  rmdir <new_directory>
+    9  rmdir<new_directory>
+   10  rmdir <directory_name>
+   11  ls
+   12  cd<directory_name>
+   13  cd <directory_name>
+   14  cd <new_directory>
+   15  touch<filename>
+   16  mkdir college
+   17  cd college
+   18  touch student.txt
+   19  ls
+   20  cat > student.txt
+   21  cp student.txt copy.txt
+   22  mv copy.txt newfile.txt
+   23  head -n 5 student.txt
+   24  tail -n 5 student.txt
+   25  rm newfile.txt
+   26  cd ..
+   27  rmdir college
+   28  man ls
+   29  pwd
+   30  ls
+   31  mkdir LinuxLab
+   32  rmdir LinuxLab
+   33  touch file1.txt
+   34  cp file1.txt file2.txt
+   35  mv file2.txt newfile.txt
+   36  cat file1.txt
+   37  ls
+   38  mkdir LinuxLab
+   39  ls
+   40  rmdir LinuxLab
+   41  ls
+   42  touch file1.txt
+   43  ls
+   44  cp file1.txt file2.txt
+   45  ls
+   46  mv file2.txt newfile.txt
+   47  ls
+   48  cat file1.txt
+   49  ls
+   50  more file1.txt
+   51  ls
+   52  head -n 5 file1.txt
+   53  ls
+   54  tail -n 5 file1.txt
+   55  ls
+   56  date
+   57  cal
+   58  ncal
+   59  cal
+   60  sudo apt update
+   61  sudo apt install ncal -y
+   62  date
+   63  cal
+   64  who
+   65  whoami
+   66  echo"Hello linux
+   67  echo"Hello linux"
+   68  echo "Hello linux"
+   69  history
+   70  wc file1.txt
+   71  sort file1.txt
+   72  ls
+   73  wc file1.txt
+   74  sort file1.txt
+   75  grep "Linux" file1.txt
+   76  find -name "file1.txt"
+   77  echo "Hello Linux" > output.txt
+   78  echo "Welcome to Ubuntu" >> output.txt
+   79  ls | sort
+   80  : cat file1.txt
+   81  ls
+   82  : cat file1.txt
+   83  chmod 644 file1.txt
+   84  chmod u+x file1.txt
+   85  chmod g+w file1.txt
+   86  ls
+   87  chmod o-r file1.txt
+   88  ls
+   89  chmod u+x file1.txt
+   90  ls
+   91  chmod g+w file1.txt
+   92  ls
+   93  cd
+   94  cd OS_Practicala
+   95  cd OS_Practical
+   96  cd ~
+   97  cd OS_Practical
+   98  : cat file1.txt
+   99  ls
+  100  cd ~/os-lab-2
+  101  pwd
+  102  echo "welcome to operating system" >file1.txt
+  103  : cat file1.txt
+  104  ls
+  105  echo "welcome to operating system" > file1.txt
+  106  : cat file1.txt
+  107  : cat file.txt
+  108  cd ~/os-lab-2
+  109  pwd
+  110  echo "welcome to operating systemlab" > file1.txt
+  111  : cat file1.txt
+  112  : cat file.txt
+  113  rmdir
+  114  rmdir file.txt
+  115  ls
+  116  cd ~/os-lab-2
+  117  ls
+  118  pwd
+  119  echo "welcome to operating system lab" > file1.txt
+  120  cat file1.txt
+  121  ls -l file1.txt
+  122  chmod u+x file1.txt
+  123  ls -l file1.txt
+  124  chmod g+w file1.txt
+  125  ls -l file1.txt
+  126  chmod o-r file1.txt
+  127  ls -l file1.txt
+  128  chmod 777 filw1.txt
+  129  chmod 777 file1.txt
+  130  ls -l file1.txt
+  131  chmod 755 file1.txt
+  132  ls -l file1.txt
+  133  chmod 600 file1.txt
+  134  ls -l file1.txt
+  135  chmod 200 file1.txt
+  136  cat file1.txt
+  137  chmod u+r file1.txt
+  138  chmod u+r file1.txt cat file1.txt
+  139  chmod u+r file1.txt
+  140  cat file1.txt
+  141  chmod 444 file1.txt, echo "New Line" >> file1.txt
+  142  chmod 444 file1.txt
+  143  echo "New Line" >> file1.txt
+  144  chmod u+w file1.txt
+  145  echo "New Line" >> file1.txt
+  146  cat file1.txt
+  147  : echo -e '#!/bin/bash\necho "Welcome to OS Lab"' > hello.sh
+  148  chmod u+x hello.sh
+  149  chmod u+x hello.sh./hello.sh
+  150  ./hello.sh
+  151  chmod u+x hello.sh
+  152  cat hello.sh
+  153  chmod u+x hello.sh
+  154  cat file1.txt
+  155  cat hello.sh
+  156  : echo -e '#!/bin/bash\necho "Welcome to OS Lab"' > hello.sh
+  157  chmod u+x hello.sh
+  158  whoami
+  159  id
+  160  ls -l file1.txt
+  161  : sudo chown root:root file1.txt
+  162  ls -l file1.txt
+  163  sudo chown "$USER:$(id -gn)" file1.txt
+  164  original_umask=$(umask)
+  165  unmask 022
+  166  touch sample.txt
+  167  mkdir Folder1
+  168  ls -id sample1.txt
+  169  original_umask=$(umask)
+  170  unmask 022
+  171  touch sample1.txt
+  172  mkdir Folder1
+  173  ls -l file1.txt Folder1
+  174  unmask 077
+  175  cd ~/os-lab-2
+  176  cat file1.txt
+  177  ls -l file1.txt
+  178  chmod 644 file1.txt
+  179  ls -l file1.txt
+  180  chmod u+x file1.txt
+  181  ls -l file1.txt
+  182  chmod g+w file1.txt
+  183  ls -l file1.txt
+  184  chmod o-r file1.txt
+  185  ls -l file1.txt
+  186  chmod 777 file1.txt
+  187  ls -l file1.txt
+  188  chmod 755 file1.txt
+  189  ls -l file1.txt
+  190  chmod 644 file1.txt
+  191  ls -l file1.txt
+  192  chmod 600 file1.txt
+  193  ls -l file1.txt
+  194  chmod 200 file1.txt
+  195  ls -l file1.txt
+  196  chmod u+r file1.txt
+  197  ls -l file1.txt
+  198  chmod 444 file1.txt
+  199  chmod u+w file1.txt
+  200  cat file1.txt
+  201  echo -e '#!/bin/bash\necho "Welcome to OS Lab"' > hello.sh
+  202  chmod u+x hello.sh
+  203  ./hello.sh
+  204  whoami
+  205  id
+  206  ls -1 file1.txt
+  207  chari
+  208  sudo chown root:root file1.txt
+  209  sudo chown "$USER:$(id -gn)" file1.txt
+  210  ls -1 file1.txt
+  211  ls -l file1.txt
+  212  original_umask=$(umask)
+  213  unmask 022
+  214  umask 022
+  215  touch sample1.txt
+  216  mkdir Folder1
+  217  ls -ld sample1.txt Folder1
+  218  mkdir Folder2
+  219  ls -ld sample2.txt Folder
+  220  ls -ld sample2.txt Folder2
+  221  umask "$original_umask"
+  222  ps
+  223  ps -e
+  224  ps -ef
+  225  ps aux
+  226  top
+  227  sleep 300
+  228  sleep 300 &
+  229  echo $!
+  230  ps
+  231  kill 8678
+  232  sleep 300
+  233  jobs
+  234  bg %1
+  235  jobs
+  236  fg %1
+  237  mkdir -p source
+  238  touch source/file1.txt
+  239  touch source/file2.txt
+  240  touch source/file3.txt
+  241  touch source/file4.txt
+  242  ls source
+  243  cat > file_management.sh <<'EOF'
+  244  chmod +x file_managemnt.sh
+  245  chmod +x file_management.sh
+  246  cat > file_management.sh <<'EOF'
+  247  #!/bin/bash
+  248  #
+  249  #!/bin/bash
+  250  touch source/file4.csv
+  251  ls source
+  252  cat > file_management.sh
+  253  cat > file_management.sh <<'EOF'
+  254  #!/bin/bash
+  255  cat > file_management.sh <<'EOF'
+  256  #!/bin/bash
+  257  source="source"
+  258  backup="Backup"
+  259  count=0
+  260  if [ ! -d "$backup
+  261  cat > file_management.sh <<'EOF'
+  262  #!/bin/bash
+  263  source="source"
+  264  backup="Backup"
+  265  count=0
+  266  if [ ! -d "$backup ]
+  267  then
+  268  cd ~/os-lab-2
+  269  mk dir -p source
+  270  mkdir -p source
+  271  touch source/file1.txt
+  272  touch source/file2.txt
+  273  touch source/file3.txt
+  274  touch source/file4.txt
+  275  ls source
+  276  cat > file_management.sh <<'EOF'
+  277  #!/bin/bash
+  278  source="source"
+  279  backup="backup"
+  280  count=0
+  281  if [ ! -d "$backup" ]
+  282  then
+  283     mkdir "$backup"
+  284     echo "Backup directory created"
+  285  fi
+  286  for file in "$source"/*.txt
+  287  do
+  288    if [ -f "$file" ]
+  289    then
+  290       if cp "$file" "$backup/"
+  291       then
+  292          echo "copied: $file"
+  293          count=$((count+1))
+  294       fi
+  295    fi
+  296  done
+  297  echo "Total files copied:$count"
+  298  EOF
+  299  chmod +x file_managemnt.sh
+  300  chmod +x file_management.sh
+  301  ./file_management.sh
+  302  ls backup
+  303  HISTORY
+  304  history
+manoj_reddy@DESKTOP-QFDDEVV:~$
