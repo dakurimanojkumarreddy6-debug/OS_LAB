@@ -1,0 +1,62 @@
+manoj_reddy@DESKTOP-QFDDEVV:~$ cd OS_Practicals/practical3
+manoj_reddy@DESKTOP-QFDDEVV:~/OS_Practicals/practical3$ pwd
+/home/manoj_reddy/OS_Practicals/practical3
+
+manoj_reddy@DESKTOP-QFDDEVV:~/OS_Practicals/practical3$ python3 --version
+Python 3.10.12
+
+manoj_reddy@DESKTOP-QFDDEVV:~/OS_Practicals/practical3$ gcc --version
+gcc (Ubuntu 11.4.0-1ubuntu1~22.04.5) 11.4.0
+Copyright (C) 2021 Free Software Foundation, Inc.
+This is free software; see the source for copying conditions. There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+
+manoj_reddy@DESKTOP-QFDDEVV:~/OS_Practicals/practical3$ nano process_info.py
+manoj_reddy@DESKTOP-QFDDEVV:~/OS_Practicals/practical3$ python3 process_info.py
+Process ID: 1021
+Parent Process ID: 997
+
+manoj_reddy@DESKTOP-QFDDEVV:~/OS_Practicals/practical3$ python3 process_info.py
+Process ID: 1022
+Parent Process ID: 997
+
+manoj_reddy@DESKTOP-QFDDEVV:~/OS_Practicals/practical3$ nano fork_demo.py
+manoj_reddy@DESKTOP-QFDDEVV:~/OS_Practicals/practical3$ python3 fork_demo.py
+Parent Process
+Parent PID: 1028
+Child Process
+Child PID: 1029
+Parent PID: 1028
+Child PID: 1029
+
+manoj_reddy@DESKTOP-QFDDEVV:~/OS_Practicals/practical3$ nano wait_demo.py
+manoj_reddy@DESKTOP-QFDDEVV:~/OS_Practicals/practical3$ python3 wait_demo.py
+Parent Process Waiting
+Child Process Started
+Child PID: 1032
+Child Process Finished
+Parent Process Resumed
+Parent Process PID: 1031
+
+manoj_reddy@DESKTOP-QFDDEVV:~/OS_Practicals/practical3$ nano exec_demo.py
+manoj_reddy@DESKTOP-QFDDEVV:~/OS_Practicals/practical3$ python3 exec_demo.py
+Before exec()
+New program executed using exec()
+
+manoj_reddy@DESKTOP-QFDDEVV:~/OS_Practicals/practical3$ echo -e "Welcome to Operating Systems Lab\nLearning File System Calls\nPython Practical Session 3" > source.txt
+
+manoj_reddy@DESKTOP-QFDDEVV:~/OS_Practicals/practical3$ cat source.txt
+Welcome to Operating Systems Lab
+Learning File System Calls
+Python Practical Session 3
+manoj_reddy@DESKTOP-QFDDEVV:~/OS_Practicals/practical3$ nano file_copy.py
+manoj_reddy@DESKTOP-QFDDEVV:~/OS_Practicals/practical3$ python3 file_copy.py
+File copied successfully
+
+manoj_reddy@DESKTOP-QFDDEVV:~/OS_Practicals/practical3$ cat destination.txt
+Welcome to Operating Systems Lab
+Learning File System Calls
+Python Practical Session 3
+
+manoj_reddy@DESKTOP-QFDDEVV:~/OS_Practicals/practical3$ diff source.txt destination.txt
+manoj_reddy@DESKTOP-QFDDEVV:~/OS_Practicals/practical3$
